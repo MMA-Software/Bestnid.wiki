@@ -1,0 +1,1 @@
+Hoy nos reunimos con el cliente y realizamos la primera entrevista.
