@@ -1,0 +1,1 @@
+Hoy el equipo se reunió para elaborar el documento de especificación de requerimientos (IEEE STD 830-1998).
