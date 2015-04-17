@@ -1,0 +1,1 @@
+Nos juntamos con el ayudante y analizamos 10 historias de usuario. Aclaramos algunas dudas conceptuales de los actores del sistema (definimos que existiran Usuarios No Registrados, Usuarios Registrados, y Administradores), y corregimos esas historias que analizamos.
