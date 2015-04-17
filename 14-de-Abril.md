@@ -1,0 +1,1 @@
+El equipo se reunió a analizar las historias de usuario corregidas, y a plantear nuevas. Se plantearon 30 historias de usuario posibles. Se realizaron los modelos del Diagrama Entidad Relacion conceptual y fisico.
