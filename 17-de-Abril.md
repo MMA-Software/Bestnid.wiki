@@ -1,0 +1,1 @@
+Nos juntamos con el ayudante y analizamos las 30 historias de usuario pensadas, descartamos algunas y elaboramos otras nuevas. Vimos el Diagrama Entidad Relación, nos planteamos la alternativa de sacar una tabla (tabla Transacciones), y agregar un estado de 'Activo' para los usuarios, categorias, subastas, ofertas, comentarios.
