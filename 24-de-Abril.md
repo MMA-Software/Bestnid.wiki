@@ -1,0 +1,1 @@
+El día de la fecha nos reunimos con el ayudante con el fin de entrar más en conocimiento acerca del documento PGP (Plan de Gestión del Proyecto).
