@@ -1,1 +1,1 @@
-El día de la fecha el equipo se reunió para realizar el Plan de Gestión de Proyecto (PGP).
+El día de la fecha el equipo se reunió para comenzar a realizar el Plan de Gestión de Proyecto (PGP).
