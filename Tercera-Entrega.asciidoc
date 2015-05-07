@@ -1,0 +1,3 @@
+Se actualizó el repositorio con el documento del plan de gestión del proyecto y se corrigieron las historias de usuario de proyecto en PivotalTracker.
+
+PGP: https://github.com/MMA-Software/Bestnid/blob/master/Documentos/PGP.pdf
