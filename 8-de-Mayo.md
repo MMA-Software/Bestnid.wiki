@@ -1,0 +1,1 @@
+El equipo se reunió con el ayudante para informarse del documento de gestión de riesgos y el documento del diseño de la interfaz para la próxima entrega.
