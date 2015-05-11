@@ -1,0 +1,1 @@
+El día de la fecha el equipo se reunió a comenzar a realizar el documento de gestión de riesgos.
