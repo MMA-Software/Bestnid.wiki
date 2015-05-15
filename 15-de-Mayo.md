@@ -1,0 +1,1 @@
+El equipo se reunió con el ayudante para terminar el documento de gestión de riesgos y aclarar algunos aspectos del documento de diseño de interfaz.
