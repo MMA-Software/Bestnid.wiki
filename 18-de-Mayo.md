@@ -1,0 +1,1 @@
+El día de la fecha el equipo se reunió a realizar el documento de diseño de interfaz.
