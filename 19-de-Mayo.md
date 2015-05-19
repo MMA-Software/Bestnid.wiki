@@ -1,0 +1,1 @@
+El día de la fecha el equipo recibió la corrección del PGP y realizó una videoconferencia para corregir el documento.
