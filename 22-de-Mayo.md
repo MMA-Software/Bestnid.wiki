@@ -1,0 +1,1 @@
+El equipo se reunió con el ayudante para puntuar las historias. El Scrum master del primer sprint es Nicolas Mattone.
