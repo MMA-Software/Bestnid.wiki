@@ -1,1 +1,0 @@
-El día de la fecha el equipo realizó una videoconferencia para continuar con la implementación de las historias de usuario.
