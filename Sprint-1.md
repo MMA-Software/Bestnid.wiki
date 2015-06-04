@@ -11,6 +11,7 @@ Como usuario registrado quiero cerrar sesión para poder dejar de tener acceso a
 El Scrum Master es Mattone Nicolas.  
 El Scrum Team está formado por: Antonio Ramiro y Montanari Franco.  
 
-Viernes 22: Reunión inicial con el ayudante. Se puntuaron las historias de la pila.  
-Martes 26: El equipo realizó una videoconferencia.  
-Domingo 31: El equipo realizó una videoconferencia para revisar la historia "Registrar usuario".  
+Viernes 22/5: Reunión inicial con el ayudante. Se puntuaron las historias de la pila.  
+Martes 26/5: El equipo realizó una videoconferencia.  
+Domingo 31/5: El equipo realizó una videoconferencia para revisar la historia "Registrar usuario".  
+Miércoles 3/6: El equipo finalizó las historias correspondientes a este Sprint.
