@@ -1,0 +1,1 @@
+El dia de la fecha el equipo realizo una videoconferencia para continuar con la construccion de bestnid.
